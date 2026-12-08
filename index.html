@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMEN — Optical Instruments &amp; Photographic Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Utility Telemetry Strip -->
+  <div class="utility-strip">
+    <div class="container utility-inner">
+      <span class="mono-tag">CALIBRATED OPTICAL INSTRUMENTS &bull; INSURED COURIER DISPATCH</span>
+      <span class="mono-tag">USE CODE <strong>LUMEN10</strong> FOR 10% OFF ORDERS &gt; $500</span>
+    </div>
+  </div>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-logo" aria-label="Lumen Home">
+        <svg class="aperture-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.75">
+          <circle cx="16" cy="16" r="14" />
+          <line x1="16" y1="2" x2="22.5" y2="13.5" />
+          <line x1="28.1" y1="9" x2="17.5" y2="11" />
+          <line x1="28.1" y1="23" x2="21" y2="17" />
+          <line x1="16" y1="30" x2="9.5" y2="18.5" />
+          <line x1="3.9" y1="23" x2="14.5" y2="21" />
+          <line x1="3.9" y1="9" x2="11" y2="15" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">LUMEN</span>
+          <span class="brand-sub">OPTICAL &amp; IMAGING</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Categories">
+        <button class="nav-link active" data-category="all">All Gear</button>
+        <button class="nav-link" data-category="cameras">Cameras</button>
+        <button class="nav-link" data-category="lenses">Lenses</button>
+        <button class="nav-link" data-category="accessories">Accessories</button>
+        <button class="nav-link" data-category="lighting">Lighting &amp; Studio</button>
+        <a href="#bundles" class="nav-link">Field Kits</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search focal length, sensor, mount..." aria-label="Search products" />
+        </div>
+
+        <button class="icon-btn" id="themeToggle" title="Toggle Darkroom Mode" aria-label="Toggle Darkroom Mode">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistFilterBtn" title="Saved Gear" aria-label="Toggle Saved Gear">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="bag-btn" id="openBagBtn" aria-label="Open Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>Bag</span>
+          <span class="bag-badge" id="bagCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow-row">
+          <span class="accent-dot"></span>
+          <span class="mono-tag">SERIES 04 &bull; FULL-FRAME, MEDIUM FORMAT &amp; ANALOG</span>
+        </div>
+        <h1>Precision glass &amp; bodies engineered for decisive light.</h1>
+        <p class="hero-lead">
+          Curated camera systems, apochromatic prime lenses, carbon-fiber supports, and color-accurate studio strobes—bench-tested before dispatch.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#catalog" class="btn btn-primary">Explore Catalog</a>
+          <a href="#advisor" class="btn btn-secondary">System Advisor</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">0.01mm</span>
+            <span class="metric-label">Collimation Tolerance</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">98+ CRI</span>
+            <span class="metric-label">Color Fidelity Standard</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">3-Year</span>
+            <span class="metric-label">Optical Bench Warranty</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="viewfinder-card">
+          <div class="vf-top">
+            <span class="mono-tag">ISO 100 &bull; 1/2000s &bull; f/1.4</span>
+            <span class="vf-rec">&bull; RAW 16-BIT</span>
+          </div>
+          <svg class="hero-camera-svg" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Rangefinder / Mirrorless Architectural Silhouette -->
+            <rect x="45" y="68" width="330" height="168" rx="14" stroke="currentColor" stroke-width="2" fill="var(--bg-elevated)" />
+            <path d="M125 68L145 42H275L295 68" stroke="currentColor" stroke-width="2" fill="var(--bg-elevated)" />
+            <!-- Top Dials -->
+            <rect x="72" y="54" width="36" height="14" rx="2" stroke="currentColor" stroke-width="1.75" />
+            <rect x="312" y="52" width="42" height="16" rx="2" stroke="currentColor" stroke-width="1.75" />
+            <line x1="320" y1="52" x2="320" y2="68" stroke="currentColor" stroke-width="1.2" />
+            <line x1="333" y1="52" x2="333" y2="68" stroke="currentColor" stroke-width="1.2" />
+            <line x1="346" y1="52" x2="346" y2="68" stroke="currentColor" stroke-width="1.2" />
+            <!-- Viewfinder Window -->
+            <rect x="186" y="49" width="48" height="14" rx="2" stroke="var(--accent)" stroke-width="1.75" />
+            <!-- Grip Texture -->
+            <rect x="56" y="84" width="54" height="136" rx="6" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3" />
+            <!-- Lens Mount & Concentric Optical Elements -->
+            <circle cx="222" cy="152" r="74" stroke="currentColor" stroke-width="2.2" fill="var(--bg-surface)" />
+            <circle cx="222" cy="152" r="62" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="222" cy="152" r="48" stroke="var(--accent)" stroke-width="1.5" />
+            <circle cx="222" cy="152" r="32" stroke="currentColor" stroke-width="1.2" />
+            <!-- Aperture Polygon -->
+            <polygon points="222,126 244,139 244,165 222,178 200,165 200,139" stroke="var(--accent)" stroke-width="1.5" fill="none" />
+            <!-- Glass Coating Reflection -->
+            <path d="M196 124C204 114 218 110 232 112" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" />
+            <!-- Calibration Crosshairs -->
+            <line x1="222" y1="68" x2="222" y2="78" stroke="var(--accent)" stroke-width="1.5" />
+            <line x1="222" y1="226" x2="222" y2="236" stroke="var(--accent)" stroke-width="1.5" />
+            <line x1="138" y1="152" x2="148" y2="152" stroke="var(--accent)" stroke-width="1.5" />
+            <line x1="296" y1="152" x2="306" y2="152" stroke="var(--accent)" stroke-width="1.5" />
+          </svg>
+          <div class="vf-bottom">
+            <span class="mono-tag">LUMEN M1-R &bull; 61MP BSI CMOS</span>
+            <span class="mono-tag">APO-SUMMICRON 50MM f/1.4</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Toolbar & Product Grid -->
+  <main id="catalog" class="catalog-section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="mono-tag section-kicker">INSTRUMENT ARCHIVE</span>
+          <h2>Optical &amp; Camera Equipment</h2>
+        </div>
+        <p class="results-counter" id="resultsCounter">Showing 12 instruments</p>
+      </div>
+
+      <!-- Filter & Sort Controls -->
+      <div class="filter-bar">
+        <div class="filter-pills" id="categoryPills">
+          <button class="pill active" data-cat="all">All Instruments</button>
+          <button class="pill" data-cat="cameras">Cameras (Mirrorless, Film, Medium Format)</button>
+          <button class="pill" data-cat="lenses">Prime &amp; Zoom Lenses</button>
+          <button class="pill" data-cat="accessories">Tripods, Filters &amp; Bags</button>
+          <button class="pill" data-cat="lighting">Strobes &amp; Continuous Light</button>
+        </div>
+
+        <div class="filter-selects">
+          <select id="mountFilter" aria-label="Filter by Mount">
+            <option value="all">All Mounts / Systems</option>
+            <option value="L-Mount">L-Mount</option>
+            <option value="E-Mount">E-Mount</option>
+            <option value="Medium Format">Medium Format</option>
+            <option value="Analog 35mm">Analog 35mm</option>
+            <option value="Universal">Universal / Studio</option>
+          </select>
+
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </main>
+
+  <!-- Turnkey Field Bundles -->
+  <section id="bundles" class="bundles-section">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="mono-tag section-kicker">CALIBRATED KITS</span>
+          <h2>Turnkey Field &amp; Studio Bundles</h2>
+        </div>
+        <span class="mono-tag">SAVE UP TO $450 WHEN PAIRED</span>
+      </div>
+
+      <div class="bundles-grid">
+        <article class="bundle-card">
+          <div class="bundle-badge mono-tag">SAVE $380 &bull; STREET &amp; REPORTAGE</div>
+          <h3>The Nocturne Rangefinder Kit</h3>
+          <p>Includes the <strong>Lumen M1-R Full-Frame Body</strong>, <strong>35mm f/1.4 Aspherical Prime</strong>, brass soft-release button, and weather-sealed waxed canvas sling.</p>
+          <div class="bundle-specs mono-tag">61MP &bull; 5-AXIS IBIS &bull; WEATHER-SEALED</div>
+          <div class="bundle-footer">
+            <div class="price-block">
+              <span class="price-old">$4,270</span>
+              <span class="price-current">$3,890</span>
+            </div>
+            <button class="btn btn-primary add-bundle-btn" data-bundle-id="bundle-nocturne">Add Kit to Bag</button>
+          </div>
+        </article>
+
+        <article class="bundle-card">
+          <div class="bundle-badge mono-tag">SAVE $450 &bull; COMMERCIAL STUDIO</div>
+          <h3>Medium Format Editorial Rig</h3>
+          <p>Includes the <strong>Lumen GFX-100S Medium Format</strong>, <strong>80mm f/1.7 Portrait Lens</strong>, <strong>600Ws TTL Monolight</strong>, and 120cm parabolic octabox.</p>
+          <div class="bundle-specs mono-tag">102MP 16-BIT &bull; 98+ CRI &bull; HSS 1/8000s</div>
+          <div class="bundle-footer">
+            <div class="price-block">
+              <span class="price-old">$7,440</span>
+              <span class="price-current">$6,990</span>
+            </div>
+            <button class="btn btn-primary add-bundle-btn" data-bundle-id="bundle-studio">Add Kit to Bag</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive System Advisor -->
+  <section id="advisor" class="advisor-section">
+    <div class="container">
+      <div class="advisor-box">
+        <div class="advisor-header">
+          <span class="mono-tag section-kicker">OPTICAL GUIDANCE</span>
+          <h2>Select Your Primary Shooting Discipline</h2>
+          <p>Filter our catalog automatically based on sensor format, optical rendering, and mobility requirements.</p>
+        </div>
+        <div class="discipline-tabs" id="disciplineTabs">
+          <button class="discipline-btn active" data-discipline="portrait">Portrait &amp; Editorial</button>
+          <button class="discipline-btn" data-discipline="landscape">Landscape &amp; Architecture</button>
+          <button class="discipline-btn" data-discipline="street">Documentary &amp; Street</button>
+          <button class="discipline-btn" data-discipline="analog">Analog &amp; Darkroom</button>
+        </div>
+        <div class="advisor-output" id="advisorOutput">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">LUMEN</span>
+        <p>Precision cameras, apochromatic optics, and studio lighting instruments. Every lens is MTF-tested on our optical bench prior to shipment.</p>
+        <span class="mono-tag">EST. 2026 &bull; SAN PEDRO / TOKYO / WETZLAR</span>
+      </div>
+      <div class="footer-col">
+        <h4>Departments</h4>
+        <ul>
+          <li><a href="#catalog" data-footer-cat="cameras">Mirrorless &amp; Medium Format</a></li>
+          <li><a href="#catalog" data-footer-cat="cameras">35mm Analog Film Bodies</a></li>
+          <li><a href="#catalog" data-footer-cat="lenses">Prime &amp; Telephoto Lenses</a></li>
+          <li><a href="#catalog" data-footer-cat="accessories">Carbon Tripods &amp; Optical Filters</a></li>
+          <li><a href="#catalog" data-footer-cat="lighting">Studio Strobes &amp; Modifiers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Calibration &amp; Care</h4>
+        <ul>
+          <li><a href="#advisor">Sensor Cleaning &amp; Collimation</a></li>
+          <li><a href="#bundles">Trade-In &amp; Upgrade Program</a></li>
+          <li><a href="#bundles">3-Year Optical Bench Warranty</a></li>
+          <li><a href="#catalog">Insured International Courier</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Technical Datasheet Modal -->
+  <div class="modal-backdrop" id="quickViewModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-body" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <div>
+        <h3>Equipment Bag</h3>
+        <span class="mono-tag" id="drawerItemCount">0 ITEMS</span>
+      </div>
+      <button class="modal-close" id="closeBagBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <span class="mono-tag" id="shippingStatusText">Add $250 more for complimentary insured courier</span>
+      <div class="meter-track">
+        <div class="meter-fill" id="shippingMeterFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="drawer-items" id="bagItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Promo code (LUMEN10 or LUMEN15)" />
+        <button class="btn btn-secondary" id="applyPromoBtn">Apply</button>
+      </div>
+      <p class="promo-feedback mono-tag" id="promoFeedback"></p>
+
+      <div class="summary-lines">
+        <div class="summary-line">
+          <span>Subtotal</span>
+          <span class="mono-num" id="bagSubtotal">$0.00</span>
+        </div>
+        <div class="summary-line" id="discountRow" style="display: none;">
+          <span>Discount</span>
+          <span class="mono-num accent-text" id="bagDiscount">-$0.00</span>
+        </div>
+        <div class="summary-line">
+          <span>Insured Courier</span>
+          <span class="mono-num" id="bagShipping">$0.00</span>
+        </div>
+        <div class="summary-line">
+          <span>Estimated Tax (8%)</span>
+          <span class="mono-num" id="bagTax">$0.00</span>
+        </div>
+        <div class="summary-line total-line">
+          <span>Total</span>
+          <span class="mono-num" id="bagTotal">$0.00</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Insured Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // LUMEN PRODUCT ARCHIVE DATA
+    // =========================================================================
+    const PRODUCTS = [
+      {
+        id: "cam-m1r",
+        name: "Lumen M1-R Full-Frame Mirrorless",
+        category: "cameras",
+        mount: "L-Mount",
+        price: 2890,
+        rating: 4.9,
+        reviews: 142,
+        badge: "FLAGSHIP BODY",
+        shortSpec: "61MP BSI CMOS • 5-Axis IBIS • Magnesium Alloy",
+        description: "Engineered with a machined brass top plate and an optical low-pass-free 61-megapixel full-frame sensor for uncompromising micro-contrast and tonal latitude.",
+        specs: {
+          "Sensor": "61.0 MP Full-Frame BSI CMOS",
+          "Dynamic Range": "15+ Stops (Dual Native ISO 64/400)",
+          "Stabilization": "5-Axis Sensor-Shift (6.5 EV)",
+          "Viewfinder": "5.76M-dot OLED EVF (0.80x)",
+          "Weather Sealing": "IP54 Dust & Moisture Sealed",
+          "Weight": "645g (Body Only)"
+        }
+      },
+      {
+        id: "cam-gfx100",
+        name: "Lumen GFX-100S Medium Format",
+        category: "cameras",
+        mount: "Medium Format",
+        price: 5290,
+        rating: 5.0,
+        reviews: 89,
+        badge: "102MP MEDIUM FORMAT",
+        shortSpec: "102MP 44x33mm • 16-Bit RAW • Leaf Shutter Sync",
+        description: "Large-format studio resolution housed in a field-portable chassis. Delivers 16-bit color depth and organic highlight roll-off for commercial and fine-art work.",
+        specs: {
+          "Sensor": "102 MP Medium Format (43.8 x 32.9mm)",
+          "Color Depth": "True 16-Bit Uncompressed RAW",
+          "Autofocus": "425-Point Phase Detection",
+          "Continuous Drive": "5.0 fps Mechanical Shutter",
+          "Storage": "Dual CFexpress Type B Slots",
+          "Weight": "900g with Battery"
+        }
+      },
+      {
+        id: "cam-f35",
+        name: "Lumen F-35 Mechanical SLR",
+        category: "cameras",
+        mount: "Analog 35mm",
+        price: 1150,
+        rating: 4.8,
+        reviews: 214,
+        badge: "ANALOG 35MM",
+        shortSpec: "Titanium Horizontal Shutter • Battery-Free Mechanical",
+        description: "A fully mechanical 35mm film camera built for generational longevity. Features a crystal-clear split-prism viewfinder and center-weighted silicon metering.",
+        specs: {
+          "Film Format": "35mm (24 x 36mm Standard)",
+          "Shutter": "1s to 1/4000s + Bulb (Mechanical)",
+          "Metering": "TTL Center-Weighted 60/40",
+          "Viewfinder": "97% Coverage, 0.85x Magnification",
+          "Chassis": "Die-Cast Copper-Silumin Alloy",
+          "Weight": "540g (Body Only)"
+        }
+      },
+      {
+        id: "lens-50apo",
+        name: "Apo-Lumen 50mm f/1.4 ASPH",
+        category: "lenses",
+        mount: "L-Mount",
+        price: 1490,
+        rating: 4.9,
+        reviews: 176,
+        badge: "APOCHROMATIC",
+        shortSpec: "11 Elements / 8 Groups • Floating Focus • 67mm Filter",
+        description: "Virtually eliminates longitudinal chromatic aberration even wide open at f/1.4. Renders crisp focal planes with buttery, painterly background transitions.",
+        specs: {
+          "Focal Length": "50mm Standard Prime",
+          "Aperture Range": "f/1.4 to f/16 (11 Rounded Blades)",
+          "Optical Formula": "11 Elements in 8 Groups (3 APO, 2 ASPH)",
+          "Min Focus Distance": "0.40m (1:6.2 Magnification)",
+          "Filter Thread": "67mm Brass Ring",
+          "Weight": "515g"
+        }
+      },
+      {
+        id: "lens-35f14",
+        name: "Lumen Summilux-R 35mm f/1.4",
+        category: "lenses",
+        mount: "E-Mount",
+        price: 1290,
+        rating: 4.8,
+        reviews: 132,
+        badge: "REPORTAGE PRIME",
+        shortSpec: "De-clickable Aperture • Linear AF Motors • 58mm",
+        description: "Compact documentary wide-normal prime combining tactile aperture clicks with silent dual linear autofocus motors for both stills and cinema.",
+        specs: {
+          "Focal Length": "35mm Wide-Normal Prime",
+          "Aperture Range": "f/1.4 to f/16 (De-clickable)",
+          "Optical Formula": "10 Elements in 7 Groups",
+          "Min Focus Distance": "0.28m",
+          "Filter Thread": "58mm",
+          "Weight": "410g"
+        }
+      },
+      {
+        id: "lens-2470",
+        name: "Lumen Vario-Pro 24-70mm f/2.8",
+        category: "lenses",
+        mount: "E-Mount",
+        price: 1790,
+        rating: 4.9,
+        reviews: 98,
+        badge: "WORKHORSE ZOOM",
+        shortSpec: "Constant f/2.8 • Fluorine Coating • 82mm Filter",
+        description: "Edge-to-edge sharpness across the entire focal range with zero focus breathing, dual programmable function buttons, and full weather-gasket protection.",
+        specs: {
+          "Focal Length": "24-70mm Standard Zoom",
+          "Aperture Range": "Constant f/2.8 to f/22",
+          "Optical Formula": "18 Elements in 13 Groups (4 ED, 3 ASPH)",
+          "Min Focus Distance": "0.21m (Wide) / 0.38m (Tele)",
+          "Filter Thread": "82mm",
+          "Weight": "795g"
+        }
+      },
+      {
+        id: "lens-80mf",
+        name: "Lumen GF 80mm f/1.7 Medium Format",
+        category: "lenses",
+        mount: "Medium Format",
+        price: 1950,
+        rating: 5.0,
+        reviews: 64,
+        badge: "PORTRAIT MASTER",
+        shortSpec: "63mm Eq. Field of View • 9-Blade Aperture • 77mm",
+        description: "Designed specifically to resolve 100MP+ medium format sensors with three-dimensional subject separation and zero onion-ring bokeh artifacts.",
+        specs: {
+          "Focal Length": "80mm (63mm Full-Frame Eq.)",
+          "Aperture Range": "f/1.7 to f/22",
+          "Optical Formula": "12 Elements in 9 Groups (2 Super ED)",
+          "Min Focus Distance": "0.70m",
+          "Filter Thread": "77mm",
+          "Weight": "795g"
+        }
+      },
+      {
+        id: "acc-tripod",
+        name: "Lumen Carbon-X Travel Tripod",
+        category: "accessories",
+        mount: "Universal",
+        price: 480,
+        rating: 4.9,
+        reviews: 205,
+        badge: "CARBON FIBER",
+        shortSpec: "18kg Payload • 1.24kg Weight • Arca-Swiss Ballhead",
+        description: "10-layer cross-woven carbon fiber legs fold down to a 7.8cm diameter profile while supporting heavy telephoto and medium-format rigs in high winds.",
+        specs: {
+          "Max Height": "162 cm (Center Column Extended)",
+          "Folded Length": "41 cm",
+          "Max Load Capacity": "18 kg (39.6 lbs)",
+          "Head Type": "Low-Profile Dual-Panning Arca Ballhead",
+          "Leg Locks": "Anodized Aluminum Twist Locks",
+          "Weight": "1.24 kg"
+        }
+      },
+      {
+        id: "acc-vnd",
+        name: "Lumen Cine-Grade Variable ND (2–5 Stops)",
+        category: "accessories",
+        mount: "Universal",
+        price: 220,
+        rating: 4.7,
+        reviews: 158,
+        badge: "SCHOTT B270 GLASS",
+        shortSpec: "Zero X-Pattern • Hard Stops • 16-Layer Nano Coat",
+        description: "Precision-polarizing German Schott glass with tactile hard stops at ND4 and ND32, eliminating cross-polarization artifacts and color shifts.",
+        specs: {
+          "Density Range": "ND4 to ND32 (2 to 5 Stops)",
+          "Glass Substrate": "Schott B270 Optical Crown Glass",
+          "Coatings": "16-Layer Hydrophobic & Anti-Reflective",
+          "Frame Material": "Knurled CNC Brass (Jam-Free)",
+          "Available Thread": "67mm / 77mm / 82mm Step-Up Included",
+          "Color Cast": "< 0.3% Neutral Shift"
+        }
+      },
+      {
+        id: "acc-bag",
+        name: "Lumen Atelier 15L Field Messenger",
+        category: "accessories",
+        mount: "Universal",
+        price: 260,
+        rating: 4.8,
+        reviews: 119,
+        badge: "WEATHERPROOF",
+        shortSpec: "X-Pac Sailcloth • Fidlock Magnetic Latches • 14" Laptop",
+        description: "Built from waterproof VX21 sailcloth with origami-inspired padded dividers that conform to two camera bodies and three prime lenses.",
+        specs: {
+          "Capacity": "15 Liters (2 Bodies + 3 Lenses + 14" Laptop)",
+          "Exterior Shell": "Waterproof X-Pac VX21 + Full-Grain Leather",
+          "Hardware": "Fidlock V-Buckle Magnetic Closures",
+          "Zippers": "YKK AquaGuard Weather-Sealed",
+          "Dimensions": "39 x 27 x 15 cm",
+          "Weight": "980g"
+        }
+      },
+      {
+        id: "lgt-strobe600",
+        name: "Lumen Pulse 600Ws TTL Monolight",
+        category: "lighting",
+        mount: "Universal",
+        price: 890,
+        rating: 4.9,
+        reviews: 77,
+        badge: "STUDIO STROBE",
+        shortSpec: "600Ws • 0.01–0.9s Recycle • 1/8000s HSS • Bowens",
+        description: "Battery-powered studio monolight delivering 360 full-power flashes per charge with +/- 75K color temperature stability across all 9 power stops.",
+        specs: {
+          "Max Power": "600Ws (9-Stop Range: 1/256 to 1/1)",
+          "Color Stability": "5600K ± 75K (Stable Color Mode)",
+          "Recycle Time": "0.01 to 0.9 Seconds",
+          "Modeling Lamp": "40W Bi-Color LED (3000K–6000K)",
+          "Modifier Mount": "Standard Bowens S-Type",
+          "Weight": "2.1 kg with Li-Ion Pack"
+        }
+      },
+      {
+        id: "lgt-cob200",
+        name: "Lumen Solis 200X Bi-Color COB LED",
+        category: "lighting",
+        mount: "Universal",
+        price: 420,
+        rating: 4.8,
+        reviews: 91,
+        badge: "CRI 98+ / TLCI 99",
+        shortSpec: "2700K–6500K • Whisper Fan (<18dB) • App & DMX",
+        description: "Continuous point-source LED engineered for hybrid photo/video studios requiring silent operation and benchmark spectral color accuracy.",
+        specs: {
+          "Output": "54,000 Lux @ 1m (with Hyper Reflector)",
+          "Color Accuracy": "CRI 98+ / TLCI 99 / SSI 85",
+          "CCT Range": "2700K to 6500K Stepless",
+          "Acoustic Noise": "< 18 dBA at 1 Meter",
+          "Power Options": "AC Adapter or Dual V-Mount Plate",
+          "Weight": "1.55 kg"
+        }
+      }
+    ];
+
+    const BUNDLES = {
+      "bundle-nocturne": {
+        id: "bundle-nocturne",
+        name: "The Nocturne Rangefinder Kit (Bundle)",
+        category: "cameras",
+        mount: "L-Mount",
+        price: 3890,
+        shortSpec: "M1-R Body + 35mm f/1.4 + Brass Release + Sling"
+      },
+      "bundle-studio": {
+        id: "bundle-studio",
+        name: "Medium Format Editorial Rig (Bundle)",
+        category: "cameras",
+        mount: "Medium Format",
+        price: 6990,
+        shortSpec: "GFX-100S + 80mm f/1.7 + 600Ws Strobe + Octabox"
+      }
+    };
+
+    const DISCIPLINES = {
+      portrait: {
+        title: "Portrait & Editorial Recommendations",
+        summary: "Prioritizes shallow depth-of-field, natural skin-tone color science, and high-speed strobe sync.",
+        ids: ["cam-gfx100", "lens-80mf", "lgt-strobe600"]
+      },
+      landscape: {
+        title: "Landscape & Architectural Recommendations",
+        summary: "Maximizes dynamic range, edge-to-edge corner resolution, neutral density filtration, and wind-stable carbon support.",
+        ids: ["cam-m1r", "lens-2470", "acc-tripod", "acc-vnd"]
+      },
+      street: {
+        title: "Documentary & Street Recommendations",
+        summary: "Compact, discreet brass-and-alloy ergonomics paired with fast 35mm/50mm primes and weather-sealed carry.",
+        ids: ["cam-m1r", "lens-35f14", "lens-50apo", "acc-bag"]
+      },
+      analog: {
+        title: "Analog & Darkroom Recommendations",
+        summary: "Pure mechanical precision with zero battery dependency, paired with classic focal lengths and optical filtration.",
+        ids: ["cam-f35", "acc-vnd", "acc-tripod"]
+      }
+    };
+
+    // =========================================================================
+    // CUSTOM ARCHITECTURAL SVG ILLUSTRATIONS BY CATEGORY
+    // =========================================================================
+    function getCategoryIllustration(product) {
+      if (product.category === "cameras") {
+        return `
+          <svg viewBox="0 0 260 170" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="34" y="44" width="192" height="98" rx="8" fill="var(--bg-surface)" />
+            <path d="M84 44L96 28H164L176 44" fill="var(--bg-surface)" />
+            <rect x="50" y="35" width="22" height="9" rx="1.5" />
+            <rect x="188" y="34" width="26" height="10" rx="1.5" />
+            <circle cx="136" cy="93" r="42" fill="var(--bg-elevated)" stroke-width="2" />
+            <circle cx="136" cy="93" r="32" stroke="var(--accent)" />
+            <circle cx="136" cy="93" r="20" />
+            <polygon points="136,78 149,85.5 149,100.5 136,108 123,100.5 123,85.5" stroke="var(--accent)" />
+            <line x1="46" y1="56" x2="76" y2="56" stroke-dasharray="2 2" />
+          </svg>`;
+      }
+      if (product.category === "lenses") {
+        return `
+          <svg viewBox="0 0 260 170" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="52" y="48" width="156" height="74" rx="6" fill="var(--bg-surface)" />
+            <rect x="44" y="54" width="8" height="62" rx="1" fill="var(--accent)" stroke="none" />
+            <line x1="82" y1="48" x2="82" y2="122" />
+            <line x1="112" y1="48" x2="112" y2="122" stroke-dasharray="3 3" />
+            <line x1="148" y1="48" x2="148" y2="122" stroke-dasharray="3 3" />
+            <line x1="182" y1="48" x2="182" y2="122" />
+            <path d="M208 52C216 64 216 106 208 118" stroke="var(--accent)" stroke-width="2" />
+            <text x="130" y="142" text-anchor="middle" font-family="JetBrains Mono" font-size="9" fill="var(--text-muted)" stroke="none">${product.mount.toUpperCase()}</text>
+          </svg>`;
+      }
+      if (product.category === "accessories") {
+        return `
+          <svg viewBox="0 0 260 170" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="130" cy="85" r="48" fill="var(--bg-surface)" />
+            <circle cx="130" cy="85" r="40" stroke="var(--accent)" stroke-dasharray="4 3" />
+            <circle cx="130" cy="85" r="28" />
+            <line x1="106" y1="109" x2="154" y2="61" stroke="var(--accent)" stroke-width="1.8" />
+            <line x1="114" y1="115" x2="158" y2="71" stroke="var(--accent)" stroke-width="1.2" />
+          </svg>`;
+      }
+      return `
+        <svg viewBox="0 0 260 170" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="64" y="52" width="108" height="66" rx="8" fill="var(--bg-surface)" />
+          <path d="M172 60L198 44V126L172 110Z" fill="var(--bg-elevated)" />
+          <circle cx="118" cy="85" r="18" stroke="var(--accent)" />
+          <line x1="208" y1="62" x2="224" y2="54" stroke="var(--accent)" stroke-width="1.8" />
+          <line x1="210" y1="85" x2="228" y2="85" stroke="var(--accent)" stroke-width="1.8" />
+          <line x1="208" y1="108" x2="224" y2="116" stroke="var(--accent)" stroke-width="1.8" />
+          <line x1="118" y1="118" x2="118" y2="146" stroke-width="2" />
+        </svg>`;
+    }
+
+    // =========================================================================
+    // APPLICATION STATE
+    // =========================================================================
+    let state = {
+      category: "all",
+      mount: "all",
+      sort: "featured",
+      search: "",
+      wishlistOnly: false,
+      wishlist: JSON.parse(localStorage.getItem("lumen_wishlist") || "[]"),
+      bag: JSON.parse(localStorage.getItem("lumen_bag") || "[]"),
+      promoCode: null,
+      discountRate: 0
+    };
+
+    // =========================================================================
+    // DOM REFERENCES
+    // =========================================================================
+    const productGrid = document.getElementById("productGrid");
+    const resultsCounter = document.getElementById("resultsCounter");
+    const searchInput = document.getElementById("searchInput");
+    const mountFilter = document.getElementById("mountFilter");
+    const sortSelect = document.getElementById("sortSelect");
+    const wishlistFilterBtn = document.getElementById("wishlistFilterBtn");
+    const wishlistCount = document.getElementById("wishlistCount");
+    const bagCount = document.getElementById("bagCount");
+    const bagDrawer = document.getElementById("bagDrawer");
+    const bagBackdrop = document.getElementById("bagBackdrop");
+    const bagItemsContainer = document.getElementById("bagItemsContainer");
+    const quickViewModal = document.getElementById("quickViewModal");
+    const modalContent = document.getElementById("modalContent");
+    const toastMsg = document.getElementById("toastMsg");
+
+    // =========================================================================
+    // FORMATTERS & UTILITIES
+    // =========================================================================
+    function formatMoney(num) {
+      return "$" + num.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+
+    function showToast(message) {
+      toastMsg.textContent = message;
+      toastMsg.classList.add("visible");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toastMsg.classList.remove("visible");
+      }, 2800);
+    }
+
+    function saveState() {
+      localStorage.setItem("lumen_wishlist", JSON.stringify(state.wishlist));
+      localStorage.setItem("lumen_bag", JSON.stringify(state.bag));
+    }
+
+    // =========================================================================
+    // RENDER PRODUCT CATALOG
+    // =========================================================================
+    function getFilteredProducts() {
+      let list = [...PRODUCTS];
+
+      if (state.category !== "all") {
+        list = list.filter(p => p.category === state.category);
+      }
+      if (state.mount !== "all") {
+        list = list.filter(p => p.mount === state.mount);
+      }
+      if (state.wishlistOnly) {
+        list = list.filter(p => state.wishlist.includes(p.id));
+      }
+      if (state.search.trim() !== "") {
+        const q = state.search.toLowerCase();
+        list = list.filter(p =>
+          p.name.toLowerCase().includes(q) ||
+          p.shortSpec.toLowerCase().includes(q) ||
+          p.mount.toLowerCase().includes(q) ||
+          p.category.toLowerCase().includes(q)
+        );
+      }
+
+      if (state.sort === "price-asc") {
+        list.sort((a, b) => a.price - b.price);
+      } else if (state.sort === "price-desc") {
+        list.sort((a, b) => b.price - a.price);
+      } else if (state.sort === "rating") {
+        list.sort((a, b) => b.rating - a.rating);
+      }
+
+      return list;
+    }
+
+    function renderProducts() {
+      const items = getFilteredProducts();
+      resultsCounter.textContent = `Showing ${items.length} instrument${items.length === 1 ? "" : "s"}`;
+      wishlistCount.textContent = state.wishlist.length;
+
+      if (items.length === 0) {
+        productGrid.innerHTML = `
+          <div class="empty-state">
+            <h3>No optical instruments match your current filter.</h3>
+            <p>Try clearing your search query, mount filter, or saved-items toggle.</p>
+            <button class="btn btn-secondary" onclick="resetFilters()">Reset All Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      productGrid.innerHTML = items.map(product => {
+        const isSaved = state.wishlist.includes(product.id);
+        return `
+          <article class="product-card">
+            <div class="card-top-bar">
+              <span class="mono-tag product-badge">${product.badge}</span>
+              <button class="wish-btn ${isSaved ? "saved" : ""}" data-wish-id="${product.id}" title="Save to Wishlist" aria-label="Save ${product.name}">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="card-illustration" data-quick-id="${product.id}">
+              ${getCategoryIllustration(product)}
+            </div>
+
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="mono-tag">${product.mount}</span>
+                <span class="rating-tag">&#9733; ${product.rating.toFixed(1)} (${product.reviews})</span>
+              </div>
+              <h3 class="product-title" data-quick-id="${product.id}">${product.name}</h3>
+              <p class="product-spec mono-tag">${product.shortSpec}</p>
+
+              <div class="card-footer">
+                <span class="product-price">${formatMoney(product.price)}</span>
+                <div class="card-actions">
+                  <button class="btn btn-ghost" data-quick-id="${product.id}">Specs</button>
+                  <button class="btn btn-primary" data-add-id="${product.id}">Add</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    window.resetFilters = function () {
+      state.category = "all";
+      state.mount = "all";
+      state.sort = "featured";
+      state.search = "";
+      state.wishlistOnly = false;
+      searchInput.value = "";
+      mountFilter.value = "all";
+      sortSelect.value = "featured";
+      wishlistFilterBtn.classList.remove("active");
+      document.querySelectorAll(".pill, .nav-link[data-category]").forEach(el => {
+        el.classList.toggle("active", (el.dataset.cat === "all" || el.dataset.category === "all"));
+      });
+      renderProducts();
+    };
+
+    // =========================================================================
+    // QUICK VIEW TECHNICAL DATASHEET MODAL
+    // =========================================================================
+    function openQuickView(productId) {
+      const product = PRODUCTS.find(p => p.id === productId);
+      if (!product) return;
+
+      const specRows = Object.entries(product.specs).map(([key, val]) => `
+        <div class="spec-row">
+          <span class="spec-key">${key}</span>
+          <span class="spec-val">${val}</span>
+        </div>
+      `).join("");
+
+      modalContent.innerHTML = `
+        <div class="modal-grid">
+          <div class="modal-visual">
+            <span class="mono-tag product-badge">${product.badge}</span>
+            ${getCategoryIllustration(product)}
+            <span class="mono-tag" style="margin-top: 12px;">MOUNT / SYSTEM: ${product.mount}</span>
+          </div>
+          <div class="modal-details">
+            <div class="card-meta">
+              <span class="mono-tag">${product.category.toUpperCase()}</span>
+              <span class="rating-tag">&#9733; ${product.rating.toFixed(1)} (${product.reviews} Verified Reviews)</span>
+            </div>
+            <h2 id="modalTitle">${product.name}</h2>
+            <p class="modal-price">${formatMoney(product.price)}</p>
+            <p class="modal-desc">${product.description}</p>
+
+            <div class="datasheet-box">
+              <div class="datasheet-title mono-tag">TECHNICAL DATASHEET</div>
+              ${specRows}
+            </div>
+
+            <div class="modal-actions">
+              <button class="btn btn-primary btn-full" onclick="addToBag('${product.id}'); closeQuickView();">
+                Add Instrument to Bag — ${formatMoney(product.price)}
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      quickViewModal.classList.add("open");
+      quickViewModal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeQuickView() {
+      quickViewModal.classList.remove("open");
+      quickViewModal.setAttribute("aria-hidden", "true");
+    }
+
+    // =========================================================================
+    // SHOPPING BAG & CHECKOUT LOGIC
+    // =========================================================================
+    window.addToBag = function (itemId) {
+      const catalogItem = PRODUCTS.find(p => p.id === itemId) || BUNDLES[itemId];
+      if (!catalogItem) return;
+
+      const existing = state.bag.find(i => i.id === itemId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.bag.push({
+          id: catalogItem.id,
+          name: catalogItem.name,
+          price: catalogItem.price,
+          mount: catalogItem.mount,
+          qty: 1
+        });
+      }
+
+      saveState();
+      renderBag();
+      showToast(`Added "${catalogItem.name}" to your bag`);
+    };
+
+    window.updateBagQty = function (itemId, delta) {
+      const idx = state.bag.findIndex(i => i.id === itemId);
+      if (idx === -1) return;
+
+      state.bag[idx].qty += delta;
+      if (state.bag[idx].qty <= 0) {
+        state.bag.splice(idx, 1);
+      }
+      saveState();
+      renderBag();
+    };
+
+    function renderBag() {
+      const totalItems = state.bag.reduce((sum, item) => sum + item.qty, 0);
+      bagCount.textContent = totalItems;
+      document.getElementById("drawerItemCount").textContent = `${totalItems} ITEM${totalItems === 1 ? "" : "S"}`;
+
+      if (state.bag.length === 0) {
+        bagItemsContainer.innerHTML = `
+          <div class="bag-empty">
+            <p>Your equipment bag is currently empty.</p>
+            <span class="mono-tag">EXPLORE CAMERAS, PRIMES &amp; STUDIO LIGHTING</span>
+          </div>
+        `;
+      } else {
+        bagItemsContainer.innerHTML = state.bag.map(item => `
+          <div class="bag-item">
+            <div class="bag-item-info">
+              <span class="mono-tag">${item.mount}</span>
+              <h4>${item.name}</h4>
+              <span class="mono-num">${formatMoney(item.price)}</span>
+            </div>
+            <div class="qty-stepper">
+              <button onclick="updateBagQty('${item.id}', -1)" aria-label="Decrease quantity">&minus;</button>
+              <span>${item.qty}</span>
+              <button onclick="updateBagQty('${item.id}', 1)" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      const subtotal = state.bag.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const discount = subtotal * state.discountRate;
+      const discountedSubtotal = subtotal - discount;
+
+      const freeShippingThreshold = 500;
+      const shipping = subtotal === 0 ? 0 : (discountedSubtotal >= freeShippingThreshold ? 0 : 25);
+      const tax = discountedSubtotal * 0.08;
+      const total = discountedSubtotal + shipping + tax;
+
+      // Update free shipping progress bar
+      const progressPct = Math.min(100, (discountedSubtotal / freeShippingThreshold) * 100);
+      document.getElementById("shippingMeterFill").style.width = `${progressPct}%`;
+      const shippingStatusText = document.getElementById("shippingStatusText");
+      if (discountedSubtotal >= freeShippingThreshold) {
+        shippingStatusText.textContent = "COMPLIMENTARY INSURED COURIER UNLOCKED";
+      } else {
+        const remaining = freeShippingThreshold - discountedSubtotal;
+        shippingStatusText.textContent = `Add ${formatMoney(remaining)} more for complimentary insured courier`;
+      }
+
+      document.getElementById("bagSubtotal").textContent = formatMoney(subtotal);
+      const discountRow = document.getElementById("discountRow");
+      if (discount > 0) {
+        discountRow.style.display = "flex";
+        document.getElementById("bagDiscount").textContent = `-${formatMoney(discount)}`;
+      } else {
+        discountRow.style.display = "none";
+      }
+      document.getElementById("bagShipping").textContent = shipping === 0 && subtotal > 0 ? "FREE" : formatMoney(shipping);
+      document.getElementById("bagTax").textContent = formatMoney(tax);
+      document.getElementById("bagTotal").textContent = formatMoney(total);
+    }
+
+    function openBag() {
+      bagDrawer.classList.add("open");
+      bagBackdrop.classList.add("open");
+    }
+
+    function closeBag() {
+      bagDrawer.classList.remove("open");
+      bagBackdrop.classList.remove("open");
+    }
+
+    // =========================================================================
+    // SYSTEM ADVISOR RENDERING
+    // =========================================================================
+    function renderAdvisor(disciplineKey) {
+      const data = DISCIPLINES[disciplineKey];
+      const recommendedProducts = data.ids.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+
+      document.getElementById("advisorOutput").innerHTML = `
+        <div class="advisor-summary">
+          <h3>${data.title}</h3>
+          <p>${data.summary}</p>
+        </div>
+        <div class="advisor-cards">
+          ${recommendedProducts.map(p => `
+            <div class="advisor-item">
+              <div>
+                <span class="mono-tag">${p.mount}</span>
+                <h4>${p.name}</h4>
+                <span class="mono-num">${formatMoney(p.price)}</span>
+              </div>
+              <button class="btn btn-secondary" onclick="addToBag('${p.id}')">+ Add</button>
+            </div>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // EVENT LISTENERS
+    // =========================================================================
+    document.addEventListener("click", (e) => {
+      // Category navigation & filter pills
+      const catBtn = e.target.closest("[data-cat], [data-category], [data-footer-cat]");
+      if (catBtn) {
+        const selectedCat = catBtn.dataset.cat || catBtn.dataset.category || catBtn.dataset.footerCat;
+        state.category = selectedCat;
+        document.querySelectorAll(".pill, .nav-link[data-category]").forEach(el => {
+          el.classList.toggle("active", (el.dataset.cat === selectedCat || el.dataset.category === selectedCat));
+        });
+        renderProducts();
+      }
+
+      // Quick View trigger
+      const quickBtn = e.target.closest("[data-quick-id]");
+      if (quickBtn) {
+        openQuickView(quickBtn.dataset.quickId);
+      }
+
+      // Add to Bag trigger
+      const addBtn = e.target.closest("[data-add-id]");
+      if (addBtn) {
+        addToBag(addBtn.dataset.addId);
+      }
+
+      // Add Bundle trigger
+      const bundleBtn = e.target.closest("[data-bundle-id]");
+      if (bundleBtn) {
+        addToBag(bundleBtn.dataset.bundleId);
+        openBag();
+      }
+
+      // Wishlist toggle on card
+      const wishBtn = e.target.closest("[data-wish-id]");
+      if (wishBtn) {
+        const id = wishBtn.dataset.wishId;
+        if (state.wishlist.includes(id)) {
+          state.wishlist = state.wishlist.filter(w => w !== id);
+          showToast("Removed from saved gear");
+        } else {
+          state.wishlist.push(id);
+          showToast("Saved to your gear wishlist");
+        }
+        saveState();
+        renderProducts();
+      }
+
+      // Discipline tabs
+      const discBtn = e.target.closest("[data-discipline]");
+      if (discBtn) {
+        document.querySelectorAll(".discipline-btn").forEach(b => b.classList.remove("active"));
+        discBtn.classList.add("active");
+        renderAdvisor(discBtn.dataset.discipline);
+      }
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderProducts();
+    });
+
+    mountFilter.addEventListener("change", (e) => {
+      state.mount = e.target.value;
+      renderProducts();
+    });
+
+    sortSelect.addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      renderProducts();
+    });
+
+    wishlistFilterBtn.addEventListener("click", () => {
+      state.wishlistOnly = !state.wishlistOnly;
+      wishlistFilterBtn.classList.toggle("active", state.wishlistOnly);
+      renderProducts();
+    });
+
+    // Darkroom Mode Toggle
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const html = document.documentElement;
+      const next = html.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      html.setAttribute("data-theme", next);
+      showToast(next === "dark" ? "Darkroom Mode enabled" : "Gallery Light Mode enabled");
+    });
+
+    // Modal & Drawer controls
+    document.getElementById("closeModalBtn").addEventListener("click", closeQuickView);
+    quickViewModal.addEventListener("click", (e) => {
+      if (e.target === quickViewModal) closeQuickView();
+    });
+
+    document.getElementById("openBagBtn").addEventListener("click", openBag);
+    document.getElementById("closeBagBtn").addEventListener("click", closeBag);
+    bagBackdrop.addEventListener("click", closeBag);
+
+    // Promo Code Application
+    document.getElementById("applyPromoBtn").addEventListener("click", () => {
+      const code = document.getElementById("promoInput").value.trim().toUpperCase();
+      const feedback = document.getElementById("promoFeedback");
+      if (code === "LUMEN10") {
+        state.promoCode = code;
+        state.discountRate = 0.10;
+        feedback.textContent = "PROMO LUMEN10 APPLIED (10% OFF)";
+        feedback.style.color = "var(--accent)";
+      } else if (code === "LUMEN15") {
+        state.promoCode = code;
+        state.discountRate = 0.15;
+        feedback.textContent = "PROMO LUMEN15 APPLIED (15% OFF)";
+        feedback.style.color = "var(--accent)";
+      } else {
+        state.promoCode = null;
+        state.discountRate = 0;
+        feedback.textContent = "INVALID CODE. TRY LUMEN10 OR LUMEN15.";
+        feedback.style.color = "#dc2626";
+      }
+      renderBag();
+    });
+
+    // Simulated Checkout Confirmation
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (state.bag.length === 0) {
+        showToast("Add an instrument to your bag first");
+        return;
+      }
+      const orderRef = "LMN-" + Math.floor(100000 + Math.random() * 900000);
+      state.bag = [];
+      state.promoCode = null;
+      state.discountRate = 0;
+      document.getElementById("promoInput").value = "";
+      document.getElementById("promoFeedback").textContent = "";
+      saveState();
+      renderBag();
+      closeBag();
+      showToast(`Order ${orderRef} confirmed! Dispatching from optical bench.`);
+    });
+
+    // Initial Render
+    renderProducts();
+    renderBag();
+    renderAdvisor("portrait");
+  </script>
+</body>
+</html>
